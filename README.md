@@ -10,11 +10,10 @@ DeepSeek Harness 右侧栏的 Markdown **只读**预览，自带一套排版，�
 **命令行**：
 
 ```sh
-dsh plugin --profile web add github:yinguobing/dsh-mdview
+dsh plugin --profile web add dsh-mdview
 ```
 
-**Web UI**：打开 **Plugins → Add plugin → Install a third-party plugin**，输入
-`github:yinguobing/dsh-mdview`，点 **Enable now**。
+**Web UI**：打开 **Plugins → Add plugin → Install a third-party plugin**，输入 `dsh-mdview`，点 **Enable now**。
 
 装完**重启一次** `dsh web`——它在进程启动时组合插件。重启会用新的访问令牌，浏览器里的旧地址会 401，用启动日志里打印的那个 URL。
 

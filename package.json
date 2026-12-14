@@ -31,5 +31,28 @@
   },
   "scripts": {
     "build": "node build.mjs"
+  },
+  "author": "yinguobing",
+  "homepage": "https://github.com/yinguobing/dsh-mdview#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yinguobing/dsh-mdview.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yinguobing/dsh-mdview/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "markdown",
+    "preview",
+    "reader"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
